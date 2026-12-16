@@ -1,32 +1,102 @@
+
 [
   {
-    "name": "經典冰拿鐵",
+    "name": "晨曦美式",
+    "category": "咖啡飲品",
+    "description": "簡單純粹的咖啡香氣。",
+    "price": 110,
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "午後拿鐵",
     "category": "咖啡飲品",
     "description": "濃郁咖啡與香醇牛奶的完美比例。",
     "price": 130,
-    "image": "assets/images/popular/product1.jpg",
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "暖陽卡布奇諾",
+    "category": "咖啡飲品",
+    "description": "綿密奶泡與咖啡交織的溫柔滋味。",
+    "price": 130,
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "慢活焦糖拿鐵",
+    "category": "咖啡飲品",
+    "description": "焦糖甜香與咖啡香氣的溫暖組合。",
+    "price": 140,
     "active": true,
     "popular": true,
     "rank": 1
   },
   {
-    "name": "手作草莓蛋糕",
-    "category": "手作甜點",
-    "description": "細緻奶油搭配新鮮草莓。",
-    "price": 160,
-    "image": "assets/images/popular/product2.jpg",
+    "name": "月光摩卡",
+    "category": "咖啡飲品",
+    "description": "巧克力與咖啡交融的濃郁風味。",
+    "price": 150,
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "靜謐抹茶拿鐵",
+    "category": "咖啡飲品",
+    "description": "茶香濃郁，搭配香醇鮮奶。",
+    "price": 140,
     "active": true,
     "popular": true,
     "rank": 2
   },
   {
-    "name": "精品美式咖啡",
+    "name": "紅茶暖時光",
     "category": "咖啡飲品",
-    "description": "簡單純粹的咖啡風味。",
-    "price": 110,
-    "image": "assets/images/popular/product3.jpg",
+    "description": "紅茶茶香與鮮奶交織的溫潤滋味。",
+    "price": 140,
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "經典留白巴斯克",
+    "category": "手作甜點",
+    "description": "外層焦香，內層綿密的乳酪蛋糕。",
+    "price": 150,
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "抹茶漫時光",
+    "category": "手作甜點",
+    "description": "濃郁抹茶香氣與滑順乳酪口感。",
+    "price": 160,
     "active": true,
     "popular": true,
     "rank": 3
+  },
+  {
+    "name": "草莓初雪",
+    "category": "手作甜點",
+    "description": "細緻戚風蛋糕與新鮮草莓，季節限定。",
+    "price": 170,
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "午後小金磚",
+    "category": "手作甜點",
+    "description": "外脆內軟的經典法式可麗露。",
+    "price": 90,
+    "active": true,
+    "popular": false
+  },
+  {
+    "name": "四季果香鬆餅",
+    "category": "手作甜點",
+    "description": "搭配當季新鮮水果。",
+    "price": 220,
+    "active": true,
+    "popular": false
   }
 ]
