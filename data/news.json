@@ -3,14 +3,14 @@
     "title": "拾光留白，與你相遇",
     "date": "2026-12-16",
     "description": "一杯咖啡的時間，讓生活慢下來。",
-    "image": "assets/images/banner/banner1.png",
+    "image": "assets/images/banner/banner1.jpg",
     "active": true
   },
   {
     "title": "冬日暖心咖啡時光",
     "date": "2026-12-16",
     "description": "在溫暖的咖啡香氣中，享受冬日午後。",
-    "image": "assets/images/banner/banner2.png",
+    "image": "assets/images/banner/banner2.jpg",
     "active": true
   }
 ]
