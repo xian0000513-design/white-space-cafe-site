@@ -1,0 +1,113 @@
+
+media:
+  input: assets/images
+  output: assets/images
+
+content:
+  - name: site
+    label: 品牌網站設定
+    type: file
+    path: data/site.json
+    fields:
+      - name: brandName
+        label: 品牌英文名稱
+        type: string
+      - name: brandChinese
+        label: 品牌中文名稱
+        type: string
+      - name: slogan
+        label: 品牌標語
+        type: string
+      - name: aboutTitle
+        label: 品牌故事標題
+        type: string
+      - name: aboutText
+        label: 品牌故事內容
+        type: text
+      - name: aboutImage
+        label: 品牌故事照片
+        type: image
+        options:
+          path: about
+      - name: banners
+        label: 首頁輪播照片
+        type: image
+        options:
+          multiple:
+            max: 4
+          path: banner
+      - name: address
+        label: 咖啡廳地址
+        type: string
+      - name: hours
+        label: 營業時間
+        type: string
+      - name: phone
+        label: 聯絡電話
+        type: string
+      - name: instagram
+        label: Instagram 網址
+        type: string
+
+  - name: products
+    label: 菜單與人氣商品
+    type: file
+    path: data/products.json
+    format: json
+    list: true
+    fields:
+      - name: name
+        label: 商品名稱
+        type: string
+      - name: category
+        label: 商品分類
+        type: string
+      - name: description
+        label: 商品介紹
+        type: text
+      - name: price
+        label: 商品價格
+        type: number
+      - name: image
+        label: 商品照片
+        type: image
+        options:
+          path: popular
+      - name: active
+        label: 是否上架
+        type: boolean
+      - name: popular
+        label: 是否為人氣商品
+        type: boolean
+      - name: rank
+        label: 人氣排序
+        type: number
+
+  - name: news
+    label: 最新消息
+    type: file
+    path: data/news.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: 消息標題
+        type: string
+      - name: date
+        label: 發布日期
+        type: date
+      - name: description
+        label: 消息內容
+        type: text
+      - name: image
+        label: 消息照片
+        type: image
+        options:
+          path: banner
+      - name: active
+        label: 是否顯示
+        type: boolean
+
+settings:
+  content:
+    merge: true
