@@ -4,14 +4,14 @@
   "slogan": "留白，是為了品嚐一杯好咖啡。",
   "aboutTitle": "在生活中，留一點空白",
   "aboutText": "在忙碌的生活裡，我們希望提供一個溫暖自在的空間，讓每個人都能放慢腳步，享受一杯用心製作的咖啡。拾光留白，讓每一段日常都有值得珍藏的時光。",
-  "aboutImage": "assets/images/about/about.jpg",
+  "aboutImage": "assets/images/about/about.png",
   "banners": [
-    "assets/images/banner/banner1.jpg",
-    "assets/images/banner/banner2.jpg",
-    "assets/images/banner/banner3.jpg",
-    "assets/images/banner/banner4.jpg"
+    "assets/images/banner/banner1.png",
+    "assets/images/banner/banner2.png",
+    "assets/images/banner/banner3.png",
+    "assets/images/banner/banner4.png"
   ],
-  "address": "請填入實際地址",
+  "address": "台北市中山區赤峰街49號1樓",
   "hours": "11:00-20:00",
   "phone": "02-2001-7746",
   "instagram": "SHIGUANG_WHITE"
