@@ -1,0 +1,32 @@
+[
+  {
+    "name": "經典冰拿鐵",
+    "category": "咖啡飲品",
+    "description": "濃郁咖啡與香醇牛奶的完美比例。",
+    "price": 130,
+    "image": "assets/images/popular/product1.jpg",
+    "active": true,
+    "popular": true,
+    "rank": 1
+  },
+  {
+    "name": "手作草莓蛋糕",
+    "category": "手作甜點",
+    "description": "細緻奶油搭配新鮮草莓。",
+    "price": 160,
+    "image": "assets/images/popular/product2.jpg",
+    "active": true,
+    "popular": true,
+    "rank": 2
+  },
+  {
+    "name": "精品美式咖啡",
+    "category": "咖啡飲品",
+    "description": "簡單純粹的咖啡風味。",
+    "price": 110,
+    "image": "assets/images/popular/product3.jpg",
+    "active": true,
+    "popular": true,
+    "rank": 3
+  }
+]
