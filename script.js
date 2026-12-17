@@ -177,7 +177,7 @@ function renderMenu() {
 
   if (!visible.length) {
     grid.innerHTML =
-      '<p class="empty-message">敬請期待。</p>';
+      '<p class="empty-message">目前沒有這個分類的商品。</p>';
     return;
   }
 
