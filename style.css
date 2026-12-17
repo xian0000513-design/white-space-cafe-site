@@ -469,3 +469,30 @@ footer small {
     right: 8px;
   }
 }
+/* 完整菜單預覽 */
+.menu-preview {
+  max-width: 900px;
+  margin: 30px auto 40px;
+  text-align: center;
+}
+
+.menu-preview h3 {
+  color: #604936;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.menu-preview p {
+  color: #887765;
+  margin-bottom: 20px;
+}
+
+.menu-preview img {
+  display: block;
+  width: 100%;
+  max-height: 650px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin: 0 auto;
+  background: #f7f2e9;
+}
