@@ -97,7 +97,7 @@ async function loadSiteSettings() {
   setText("hero-slogan", site.slogan, "留白，是為了品嚐一杯好咖啡。");
   setText("about-title", site.aboutTitle, "在生活中，留一點空白");
   setText("about-text", site.aboutText, "歡迎來到拾光留白。");
-  setText("contact-address", site.address, "地址資訊準備中");
+  setText("contact-address", site.address, "台北市中山區赤峰街49號");
   setText("contact-hours", site.hours, "11:00-20:00");
   setText("contact-phone", site.phone, "02-2001-7746");
 
