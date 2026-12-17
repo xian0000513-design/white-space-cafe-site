@@ -176,10 +176,15 @@ function renderMenu() {
   );
 
   if (!visible.length) {
+  if (currentCategory === "輕食") {
+    grid.innerHTML =
+      '<p class="empty-message">尚未開賣，敬請期待</p>';
+  } else {
     grid.innerHTML =
       '<p class="empty-message">目前沒有這個分類的商品。</p>';
-    return;
   }
+  return;
+}
 
   visible.forEach(product => {
     grid.appendChild(makeProductCard(product));
